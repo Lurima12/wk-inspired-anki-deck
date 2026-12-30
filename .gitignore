@@ -1,0 +1,16 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+dist/
+
+# Bring your own personal data; no WaniKani-derived data is distributed here.
+data/level-*.json
+data/counts.json
+assets/reference/level_reference.md
+assets/media/*.png
+assets/media/*.svg
+assets/media/*.jpg
+assets/media/*.jpeg
+assets/screenshots/
+export/
