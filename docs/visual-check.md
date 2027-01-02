@@ -8,6 +8,7 @@ Check in **Preview** in both light and dark themes:
 
 - [ ] Card page background follows the Anki app theme (not fixed black).
 - [ ] The type label (`Radical` / `Kanji` / `Vocabulary`) and level are visible on every card.
+- [ ] The deck list shows `Level 01` … `Level 10` in numeric order (`Level 10` last).
 - [ ] Category-colored background and badge are distinct in both themes.
 - [ ] The front shows no answer, reading, furigana, or mnemonic.
 - [ ] Learning cards are flip cards (no answer box); `4. Practice` fronts show one answer box.

@@ -582,7 +582,7 @@ KIND_PREFIX = {"radicals": "1.", "kanji": "2.", "vocabulary": "3.", "practice": 
 
 
 def deck_name(level: int, kind: str | None = None) -> str:
-    base = f"{DECK_NAME}::Level {level}"
+    base = f"{DECK_NAME}::Level {level:02d}"
     if kind is None:
         return base
     return f"{base}::{KIND_PREFIX[kind]} {kind.capitalize()}"

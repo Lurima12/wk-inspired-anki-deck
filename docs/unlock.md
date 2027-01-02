@@ -8,6 +8,9 @@ Browser. Each check is one search, each unlock is one select-all + unsuspend (`C
 - **Guru** means a review interval of at least 7 days (`prop:ivl>=7`).
 - **Threshold** for a subdeck is `ceil(0.9 × cards shipped in that subdeck)`.
   Radicals have 1 card per item; kanji and vocabulary have 2 (meaning + reading).
+Level deck names are zero-padded (`Level 01` … `Level 10`) so Anki's alphabetical deck
+sort lists them in numeric order.
+
 - Level `N` kanji unlock after the Level `N` radicals gate.
 - Level `N` vocabulary unlock after the Level `N` kanji gate.
 - Level `N+1` radicals unlock after the Level `N` kanji gate.
@@ -27,7 +30,7 @@ Example output structure (values depend on your data):
 
 ```text
 Initial state after import (Browse):
-  search: deck:"WaniKani Style Inspired Deck (Level 1 - 10)" -deck:"WaniKani Style Inspired Deck (Level 1 - 10)::Level 1::1. Radicals"
+  search: deck:"WaniKani Style Inspired Deck (Level 1 - 10)" -deck:"WaniKani Style Inspired Deck (Level 1 - 10)::Level 01::1. Radicals"
   select all, then toggle suspend (Ctrl+J / Cmd+J)
 
 Level 1

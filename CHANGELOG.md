@@ -1,5 +1,14 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Zero-pad level deck names to `Level 01` … `Level 10` so Anki's alphabetical deck sort
+  lists `Level 10` last instead of between `Level 1` and `Level 2`. Deck IDs, GUIDs, note
+  types, and schedules are unchanged; `docs/setup.md` documents renaming existing
+  non-padded decks before re-import.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added

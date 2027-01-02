@@ -130,7 +130,8 @@ flip cards; `4. Practice` cards use Anki's native `{{type:...}}` answer box and 
 typed answers without grading automatically. The learner still chooses Again / Hard /
 Good / Easy after seeing the comparison.
 
-The code uses the deck name `WaniKani Style Inspired Deck (Level 1 - 10)` by default in
+The code uses the deck name `WaniKani Style Inspired Deck (Level 1 - 10)` and zero-padded
+level decks (`Level 01` … `Level 10`, so Anki sorts `Level 10` last) by default in
 `src/models.py`; change `DECK_NAME` there if you prefer a different local deck title.
 
 ## License

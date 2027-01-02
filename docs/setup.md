@@ -67,11 +67,11 @@ Practice` deck itself, not the root deck.
 ## 4. Suspend everything that is still locked
 
 In the **Browse** window, suspend all cards outside the first active subdeck. For example,
-if the first active subdeck is `WaniKani Style Inspired Deck (Level 1 - 10)::Level 1::1.
+if the first active subdeck is `WaniKani Style Inspired Deck (Level 1 - 10)::Level 01::1.
 Radicals`:
 
 ```text
-deck:"WaniKani Style Inspired Deck (Level 1 - 10)" -deck:"WaniKani Style Inspired Deck (Level 1 - 10)::Level 1::1. Radicals"
+deck:"WaniKani Style Inspired Deck (Level 1 - 10)" -deck:"WaniKani Style Inspired Deck (Level 1 - 10)::Level 01::1. Radicals"
 ```
 
 Select all results (`Ctrl+A` / `Cmd+A`) and toggle suspend (`Ctrl+J` / `Cmd+J`). After this
@@ -87,3 +87,11 @@ Sync with AnkiWeb. FSRS needs Anki 23.10+, AnkiMobile 23.10+, or AnkiDroid 2.17+
 Import the new `.apkg` over the old one. Stable GUIDs update notes in place and keep your
 schedules. Re-check step 3 if the build notes say options changed, and repeat step 4 plus
 the gates in `docs/unlock.md` for any newly added locked levels or practice decks.
+
+Level deck names are zero-padded (`Level 01` … `Level 10`) so Anki's alphabetical deck
+sort keeps `Level 10` last instead of between `Level 1` and `Level 2`. If you previously
+imported a package with non-padded names (`Level 1` … `Level 9`), rename those existing
+parent decks to `Level 01` … `Level 09` in Anki before importing the new `.apkg`; renaming a
+parent also renames its subdecks, and the import then updates them in place and keeps your
+schedules. If you already imported first, delete the empty duplicate `Level 01` … `Level 09`
+decks Anki created, rename the old parent decks, and continue.
